@@ -1,0 +1,17 @@
+{
+    "emb_recall_top_n": 80,
+    "reranker_top_n": 20,
+    "response_top_k": 20,
+    "hybrid_emb_candidates": 50,
+    "hybrid_bm25_candidates": 50,
+    "hybrid_rrf_k": 40,
+    "reranker_batch_size": 20,
+    "reranker_max_retries": 5,
+    "reranker_retry_delay": 0.8,
+    "reranker_timeout": 120,
+    "reranker_fallback_threshold": 0.3,
+    "reranker_concurrent_batches": 5,
+    "reranker_instruction": "Determine if the passage contains specific facts, entities (names, dates, locations), or details that directly answer the question.",
+    "context_max_tokens": 1000000,
+    "context_tokenizer": "gpt-4"
+}

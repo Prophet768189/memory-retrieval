@@ -1,0 +1,7 @@
+interface:
+  display_name: "Claude Memory Retrieval"
+  short_description: "Call local DiagTrace memory retrieval by conv_id"
+  default_prompt: "Use $claude-memory-retrieval to retrieve local conversation memory from DiagTrace indexes with a conv_id and query."
+
+policy:
+  allow_implicit_invocation: true

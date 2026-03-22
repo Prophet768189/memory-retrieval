@@ -1,0 +1,12 @@
+{
+  "provider": "deepinfra",
+  "api_key": "",
+  "base_url": "",
+  "model": "Qwen/Qwen3-Embedding-4B",
+  "timeout": 30,
+  "max_retries": 3,
+  "batch_size": 10,
+  "max_concurrent_requests": 5,
+  "encoding_format": "float",
+  "dimensions": 1024
+}

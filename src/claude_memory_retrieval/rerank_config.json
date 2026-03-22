@@ -1,0 +1,10 @@
+{
+  "provider": "dashscope",
+  "api_key": "",
+  "base_url": "",
+  "model": "qwen3-rerank",
+  "timeout": 120,
+  "max_retries": 5,
+  "batch_size": 10,
+  "max_concurrent_requests": 5
+}

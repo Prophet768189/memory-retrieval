@@ -1,0 +1,7 @@
+aiohttp>=3.13.3
+nltk>=3.9.3
+numpy>=2.4.2
+openai>=1.0.0
+python-dotenv>=1.0.0
+rank-bm25>=0.2.2
+tiktoken>=0.12.0
